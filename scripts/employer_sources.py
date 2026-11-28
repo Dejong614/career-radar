@@ -259,8 +259,34 @@ def fetch_didi(source, normalize, eligible, match_metros, request_json):
     return records, len(result['result'])
 
 
+def fetch_drmp(source, normalize, request_json):
+    postings = request_json(source['feed_url'])['data']
+    if not isinstance(postings, list):
+        raise ValueError('Invalid Pinpoint postings list')
+    rows = []
+    scanned = 0
+    for posting in postings:
+        job = posting['job']
+        units = [(job.get(field) or {}).get('name', '') for field in
+                 ('department', 'division', 'structure_custom_group_one')]
+        if not any(re.search(r'\bDRMP\b', unit, re.I) for unit in units):
+            continue
+        scanned += 1
+        description = ' '.join(posting.get(field) or '' for field in
+                               ('description', 'key_responsibilities', 'skills_knowledge_expertise'))
+        row = normalize(source, posting['id'], posting['title'], posting['location']['name'],
+                        description, posting['url'], employment=posting.get('employment_type_text') or '',
+                        context=(job.get('department') or {}).get('name', ''))
+        if row:
+            rows.append(row)
+    if postings and not scanned:
+        raise ValueError('No DRMP organization labels in group feed; verify employer attribution')
+    return rows, scanned
+
+
 def fetch_extra(source, normalize, eligible, match_metros, request_json):
     provider = source['provider']
+    if provider == 'pinpoint': return fetch_drmp(source, normalize, request_json)
     if provider == 'oracle': return fetch_oracle(source, normalize, eligible, match_metros, request_json)
     if provider == 'didi': return fetch_didi(source, normalize, eligible, match_metros, request_json)
     return {'kittelson': fetch_kittelson, 'icims': fetch_icims, 'progressive': fetch_progressive, 'gmxml': fetch_gm}[provider](source, normalize, eligible, match_metros)

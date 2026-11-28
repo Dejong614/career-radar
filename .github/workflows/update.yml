@@ -22,7 +22,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 75
     outputs:
       collection_outcome: ${{ steps.collect.outcome }}
     steps:

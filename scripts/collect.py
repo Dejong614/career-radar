@@ -336,7 +336,7 @@ def main():
         if previous.exists():
             timestamp = json.loads(previous.read_text(encoding="utf-8"))["generated_at"]
     if not args.export_only:
-        with ThreadPoolExecutor(max_workers=4) as pool:
+        with ThreadPoolExecutor(max_workers=8) as pool:
             futures = {pool.submit(fetch_source, s): s for s in sources}
             for future in as_completed(futures):
                 source = futures[future]

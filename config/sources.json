@@ -231,5 +231,945 @@
     "homepage": "https://careers.didiglobal.com/",
     "api_url": "https://cdncareers.didiglobal.com:34003",
     "coverage_note": "国际公开招聘板；七个美国都会区/美国 Remote 的研究类岗位。目前没有匹配不等于全球无职位，也不覆盖中国招聘站。"
+  },
+  {
+    "id": "vhb",
+    "company": "VHB",
+    "track": "traffic",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://careers-vhb.icims.com/jobs",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "dewberry",
+    "company": "Dewberry",
+    "track": "traffic",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://careers-dewberry.icims.com/jobs",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "hntb",
+    "company": "HNTB",
+    "track": "traffic",
+    "provider": "workday",
+    "board": "HNTB_Careers",
+    "homepage": "https://hntb.wd5.myworkdayjobs.com/HNTB_Careers",
+    "host": "hntb.wd5.myworkdayjobs.com",
+    "tenant": "hntb",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "leidos",
+    "company": "Leidos",
+    "track": "traffic",
+    "provider": "workday",
+    "board": "external",
+    "homepage": "https://leidos.wd5.myworkdayjobs.com/external",
+    "host": "leidos.wd5.myworkdayjobs.com",
+    "tenant": "leidos",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "stv",
+    "company": "STV",
+    "track": "traffic",
+    "provider": "workday",
+    "board": "stv",
+    "homepage": "https://stvinc.wd5.myworkdayjobs.com/stv",
+    "host": "stvinc.wd5.myworkdayjobs.com",
+    "tenant": "stvinc",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "gannett-fleming-transystems-gft",
+    "company": "Gannett Fleming TranSystems GFT",
+    "track": "traffic",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://careers-gannettfleming.icims.com/jobs",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "rs-h",
+    "company": "RS&H",
+    "track": "traffic",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://careers-rsandh.icims.com/jobs",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "nv5",
+    "company": "NV5",
+    "track": "traffic",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://uscareers-nv5jobs.icims.com/jobs",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "cha-consulting",
+    "company": "CHA Consulting",
+    "track": "traffic",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://jobs-challp.icims.com/jobs",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "weston-sampson",
+    "company": "Weston & Sampson",
+    "track": "traffic",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://careers-wseinc.icims.com/jobs",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "tylin",
+    "company": "TYLin",
+    "track": "traffic",
+    "provider": "workday",
+    "board": "Global_Infrastructure",
+    "homepage": "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure",
+    "host": "gi.wd1.myworkdayjobs.com",
+    "tenant": "gi",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "parsons-corporation",
+    "company": "Parsons Corporation",
+    "track": "traffic",
+    "provider": "workday",
+    "board": "Search",
+    "homepage": "https://parsons.wd5.myworkdayjobs.com/Search",
+    "host": "parsons.wd5.myworkdayjobs.com",
+    "tenant": "parsons",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "timmons-group",
+    "company": "Timmons Group",
+    "track": "traffic",
+    "provider": "smartrecruiters",
+    "board": "TimmonsGroup1",
+    "homepage": "https://jobs.smartrecruiters.com/TimmonsGroup1",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "drmp",
+    "company": "DRMP",
+    "track": "traffic",
+    "provider": "pinpoint",
+    "board": "drmp",
+    "homepage": "https://trilongroup.pinpointhq.com/drmp",
+    "feed_url": "https://trilongroup.pinpointhq.com/postings.json"
+  },
+  {
+    "id": "bge-inc",
+    "company": "BGE Inc",
+    "track": "traffic",
+    "provider": "greenhouse",
+    "board": "bgeinc",
+    "homepage": "https://job-boards.greenhouse.io/bgeinc"
+  },
+  {
+    "id": "mcadams",
+    "company": "McAdams",
+    "track": "traffic",
+    "provider": "greenhouse",
+    "board": "mcadams",
+    "homepage": "https://job-boards.greenhouse.io/mcadams"
+  },
+  {
+    "id": "consor-engineers",
+    "company": "CONSOR Engineers",
+    "track": "traffic",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://careers-consoreng.icims.com/jobs",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "imeg",
+    "company": "IMEG",
+    "track": "traffic",
+    "provider": "workday",
+    "board": "Imeg_Careers",
+    "homepage": "https://imeg.wd1.myworkdayjobs.com/Imeg_Careers",
+    "host": "imeg.wd1.myworkdayjobs.com",
+    "tenant": "imeg",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "atkinsrealis",
+    "company": "AtkinsRéalis",
+    "track": "traffic",
+    "provider": "workday",
+    "board": "careers",
+    "homepage": "https://slihrms.wd3.myworkdayjobs.com/careers",
+    "host": "slihrms.wd3.myworkdayjobs.com",
+    "tenant": "slihrms",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "ramboll",
+    "company": "Ramboll",
+    "track": "traffic",
+    "provider": "smartrecruiters",
+    "board": "Ramboll3",
+    "homepage": "https://jobs.smartrecruiters.com/Ramboll3",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "olsson",
+    "company": "Olsson",
+    "track": "traffic",
+    "provider": "greenhouse",
+    "board": "olsson",
+    "homepage": "https://job-boards.greenhouse.io/olsson"
+  },
+  {
+    "id": "arcadis",
+    "company": "Arcadis",
+    "track": "traffic",
+    "provider": "smartrecruiters",
+    "board": "IBIGroup",
+    "homepage": "https://jobs.smartrecruiters.com/IBIGroup",
+    "queries": [
+      "traffic",
+      "transportation"
+    ]
+  },
+  {
+    "id": "toyota-research-institute",
+    "company": "Toyota Research Institute",
+    "track": "av",
+    "provider": "lever",
+    "board": "tri",
+    "homepage": "https://jobs.lever.co/tri"
+  },
+  {
+    "id": "woven-by-toyota",
+    "company": "Woven by Toyota",
+    "track": "av",
+    "provider": "lever",
+    "board": "woven-by-toyota",
+    "homepage": "https://jobs.lever.co/woven-by-toyota"
+  },
+  {
+    "id": "applied-intuition",
+    "company": "Applied Intuition",
+    "track": "av",
+    "provider": "ashby",
+    "board": "applied",
+    "homepage": "https://jobs.ashbyhq.com/applied"
+  },
+  {
+    "id": "torc-robotics",
+    "company": "Torc Robotics",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "torcrobotics",
+    "homepage": "https://job-boards.greenhouse.io/torcrobotics"
+  },
+  {
+    "id": "may-mobility",
+    "company": "May Mobility",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "maymobility",
+    "homepage": "https://job-boards.greenhouse.io/maymobility"
+  },
+  {
+    "id": "kodiak-robotics",
+    "company": "Kodiak Robotics",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "kodiak",
+    "homepage": "https://job-boards.greenhouse.io/kodiak"
+  },
+  {
+    "id": "gatik",
+    "company": "Gatik",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "gatikaiinc",
+    "homepage": "https://job-boards.greenhouse.io/gatikaiinc"
+  },
+  {
+    "id": "stack-av",
+    "company": "Stack AV",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "stackav",
+    "homepage": "https://job-boards.greenhouse.io/stackav"
+  },
+  {
+    "id": "wayve",
+    "company": "Wayve",
+    "track": "av",
+    "provider": "ashby",
+    "board": "wayve",
+    "homepage": "https://jobs.ashbyhq.com/wayve"
+  },
+  {
+    "id": "weride",
+    "company": "WeRide",
+    "track": "av",
+    "provider": "lever",
+    "board": "weride",
+    "homepage": "https://jobs.lever.co/weride"
+  },
+  {
+    "id": "plusai",
+    "company": "PlusAI",
+    "track": "av",
+    "provider": "lever",
+    "board": "plus-2",
+    "homepage": "https://jobs.lever.co/plus-2"
+  },
+  {
+    "id": "aeva",
+    "company": "Aeva",
+    "track": "av",
+    "provider": "lever",
+    "board": "aeva",
+    "homepage": "https://jobs.lever.co/aeva"
+  },
+  {
+    "id": "nvidia",
+    "company": "NVIDIA",
+    "track": "av",
+    "provider": "workday",
+    "board": "NvidiaExternalCareerSite",
+    "homepage": "https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite",
+    "host": "nvidia.wd5.myworkdayjobs.com",
+    "tenant": "nvidia",
+    "queries": [
+      "autonomous vehicles",
+      "autonomous driving",
+      "robotics simulation"
+    ]
+  },
+  {
+    "id": "lucid-motors",
+    "company": "Lucid Motors",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "lucidmotors",
+    "homepage": "https://job-boards.greenhouse.io/lucidmotors"
+  },
+  {
+    "id": "latitude-ai",
+    "company": "Latitude AI",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "latitude",
+    "homepage": "https://job-boards.greenhouse.io/latitude"
+  },
+  {
+    "id": "serve-robotics",
+    "company": "Serve Robotics",
+    "track": "av",
+    "provider": "ashby",
+    "board": "serverobotics",
+    "homepage": "https://jobs.ashbyhq.com/serverobotics"
+  },
+  {
+    "id": "parallel-systems",
+    "company": "Parallel Systems",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "parallel",
+    "homepage": "https://job-boards.greenhouse.io/parallel"
+  },
+  {
+    "id": "cyngn",
+    "company": "Cyngn",
+    "track": "av",
+    "provider": "lever",
+    "board": "cyngn",
+    "homepage": "https://jobs.lever.co/cyngn"
+  },
+  {
+    "id": "reliable-robotics",
+    "company": "Reliable Robotics",
+    "track": "av",
+    "provider": "ashby",
+    "board": "reliable-robotics",
+    "homepage": "https://jobs.ashbyhq.com/reliable-robotics"
+  },
+  {
+    "id": "skydio",
+    "company": "Skydio",
+    "track": "av",
+    "provider": "ashby",
+    "board": "skydio",
+    "homepage": "https://jobs.ashbyhq.com/skydio"
+  },
+  {
+    "id": "helm-ai",
+    "company": "Helm AI",
+    "track": "av",
+    "provider": "ashby",
+    "board": "helm-ai",
+    "homepage": "https://jobs.ashbyhq.com/helm-ai"
+  },
+  {
+    "id": "glydways",
+    "company": "Glydways",
+    "track": "av",
+    "provider": "greenhouse",
+    "board": "glydways",
+    "homepage": "https://job-boards.greenhouse.io/glydways"
+  },
+  {
+    "id": "the-hartford",
+    "company": "The Hartford",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Careers_External",
+    "homepage": "https://thehartford.wd5.myworkdayjobs.com/Careers_External",
+    "host": "thehartford.wd5.myworkdayjobs.com",
+    "tenant": "thehartford",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "nationwide-insurance",
+    "company": "Nationwide Insurance",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "nationwide_career",
+    "homepage": "https://nationwide.wd1.myworkdayjobs.com/nationwide_career",
+    "host": "nationwide.wd1.myworkdayjobs.com",
+    "tenant": "nationwide",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "american-family-insurance",
+    "company": "American Family Insurance",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Careers",
+    "homepage": "https://amfam.wd1.myworkdayjobs.com/Careers",
+    "host": "amfam.wd1.myworkdayjobs.com",
+    "tenant": "amfam",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "allstate",
+    "company": "Allstate",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "allstate_careers",
+    "homepage": "https://allstate.wd5.myworkdayjobs.com/allstate_careers",
+    "host": "allstate.wd5.myworkdayjobs.com",
+    "tenant": "allstate",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "usaa",
+    "company": "USAA",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "USAAJOBSWD",
+    "homepage": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD",
+    "host": "usaa.wd1.myworkdayjobs.com",
+    "tenant": "usaa",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "aig",
+    "company": "AIG",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "aig",
+    "homepage": "https://aig.wd1.myworkdayjobs.com/aig",
+    "host": "aig.wd1.myworkdayjobs.com",
+    "tenant": "aig",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "cna-insurance",
+    "company": "CNA Insurance",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "CNA_Careers",
+    "homepage": "https://cna.wd1.myworkdayjobs.com/CNA_Careers",
+    "host": "cna.wd1.myworkdayjobs.com",
+    "tenant": "cna",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "markel",
+    "company": "Markel",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "GlobalCareers",
+    "homepage": "https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers",
+    "host": "markelcorp.wd5.myworkdayjobs.com",
+    "tenant": "markelcorp",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "arch-capital-group",
+    "company": "Arch Capital Group",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Careers",
+    "homepage": "https://archgroup.wd1.myworkdayjobs.com/Careers",
+    "host": "archgroup.wd1.myworkdayjobs.com",
+    "tenant": "archgroup",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "axis-capital",
+    "company": "AXIS Capital",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "axiscareers",
+    "homepage": "https://axiscapital.wd1.myworkdayjobs.com/axiscareers",
+    "host": "axiscapital.wd1.myworkdayjobs.com",
+    "tenant": "axiscapital",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "renaissancere",
+    "company": "RenaissanceRe",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "RenaissanceRe_Careers",
+    "homepage": "https://renre.wd503.myworkdayjobs.com/RenaissanceRe_Careers",
+    "host": "renre.wd503.myworkdayjobs.com",
+    "tenant": "renre",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "kemper",
+    "company": "Kemper",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Kemper_Careers",
+    "homepage": "https://kemper.wd5.myworkdayjobs.com/Kemper_Careers",
+    "host": "kemper.wd5.myworkdayjobs.com",
+    "tenant": "kemper",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "mercury-insurance",
+    "company": "Mercury Insurance",
+    "track": "insurance",
+    "provider": "icims",
+    "board": "jobs",
+    "homepage": "https://careers-mercuryinsurance.icims.com/jobs",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "assurant",
+    "company": "Assurant",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Assurant_Careers",
+    "homepage": "https://assurant.wd1.myworkdayjobs.com/Assurant_Careers",
+    "host": "assurant.wd1.myworkdayjobs.com",
+    "tenant": "assurant",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "prudential-financial",
+    "company": "Prudential Financial",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Careers",
+    "homepage": "https://pru.wd5.myworkdayjobs.com/Careers",
+    "host": "pru.wd5.myworkdayjobs.com",
+    "tenant": "pru",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "pacific-life",
+    "company": "Pacific Life",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "PacificLifeCareers",
+    "homepage": "https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers",
+    "host": "pacificlife.wd1.myworkdayjobs.com",
+    "tenant": "pacificlife",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "guardian-life",
+    "company": "Guardian Life",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Guardian-Life-Careers",
+    "homepage": "https://guardianlife.wd5.myworkdayjobs.com/Guardian-Life-Careers",
+    "host": "guardianlife.wd5.myworkdayjobs.com",
+    "tenant": "guardianlife",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "hippo-insurance",
+    "company": "Hippo Insurance",
+    "track": "insurance",
+    "provider": "greenhouse",
+    "board": "hippo70",
+    "homepage": "https://job-boards.greenhouse.io/hippo70"
+  },
+  {
+    "id": "pie-insurance",
+    "company": "Pie Insurance",
+    "track": "insurance",
+    "provider": "greenhouse",
+    "board": "PieInsurance",
+    "homepage": "https://job-boards.greenhouse.io/PieInsurance"
+  },
+  {
+    "id": "kin-insurance",
+    "company": "Kin Insurance",
+    "track": "insurance",
+    "provider": "ashby",
+    "board": "kin",
+    "homepage": "https://jobs.ashbyhq.com/kin"
+  },
+  {
+    "id": "oscar-health",
+    "company": "Oscar Health",
+    "track": "insurance",
+    "provider": "greenhouse",
+    "board": "oscar",
+    "homepage": "https://job-boards.greenhouse.io/oscar"
+  },
+  {
+    "id": "clover-health",
+    "company": "Clover Health",
+    "track": "insurance",
+    "provider": "greenhouse",
+    "board": "cloverhealth",
+    "homepage": "https://job-boards.greenhouse.io/cloverhealth"
+  },
+  {
+    "id": "ccc-intelligent-solutions",
+    "company": "CCC Intelligent Solutions",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "broadbean_external",
+    "homepage": "https://cccis.wd1.myworkdayjobs.com/broadbean_external",
+    "host": "cccis.wd1.myworkdayjobs.com",
+    "tenant": "cccis",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "unum",
+    "company": "Unum",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "External",
+    "homepage": "https://unum.wd1.myworkdayjobs.com/External",
+    "host": "unum.wd1.myworkdayjobs.com",
+    "tenant": "unum",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "sun-life",
+    "company": "Sun Life",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Experienced",
+    "homepage": "https://sunlife.wd3.myworkdayjobs.com/Experienced",
+    "host": "sunlife.wd3.myworkdayjobs.com",
+    "tenant": "sunlife",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "manulife",
+    "company": "Manulife",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "MFCJH_Jobs",
+    "homepage": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs",
+    "host": "manulife.wd3.myworkdayjobs.com",
+    "tenant": "manulife",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "voya-financial",
+    "company": "Voya Financial",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "voya_jobs",
+    "homepage": "https://godirect.wd5.myworkdayjobs.com/voya_jobs",
+    "host": "godirect.wd5.myworkdayjobs.com",
+    "tenant": "godirect",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "transamerica",
+    "company": "Transamerica",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "US",
+    "homepage": "https://transamerica.wd5.myworkdayjobs.com/US",
+    "host": "transamerica.wd5.myworkdayjobs.com",
+    "tenant": "transamerica",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "corebridge-financial",
+    "company": "Corebridge Financial",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "CorebridgeFinancial",
+    "homepage": "https://corebridgefinancial.wd1.myworkdayjobs.com/CorebridgeFinancial",
+    "host": "corebridgefinancial.wd1.myworkdayjobs.com",
+    "tenant": "corebridgefinancial",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "qbe",
+    "company": "QBE",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "QBE-Careers",
+    "homepage": "https://qbe.wd3.myworkdayjobs.com/QBE-Careers",
+    "host": "qbe.wd3.myworkdayjobs.com",
+    "tenant": "qbe",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "hiscox",
+    "company": "Hiscox",
+    "track": "insurance",
+    "provider": "workday",
+    "board": "Hiscox_External_Site",
+    "homepage": "https://hiscox.wd3.myworkdayjobs.com/Hiscox_External_Site",
+    "host": "hiscox.wd3.myworkdayjobs.com",
+    "tenant": "hiscox",
+    "queries": [
+      "actuarial",
+      "data scientist",
+      "risk modeling",
+      "pricing analyst"
+    ]
+  },
+  {
+    "id": "cambridge-mobile-telematics",
+    "company": "Cambridge Mobile Telematics",
+    "track": "insurance",
+    "provider": "greenhouse",
+    "board": "cmt",
+    "homepage": "https://job-boards.greenhouse.io/cmt"
+  },
+  {
+    "id": "bestow-insurance",
+    "company": "Bestow insurance",
+    "track": "insurance",
+    "provider": "ashby",
+    "board": "bestow",
+    "homepage": "https://jobs.ashbyhq.com/bestow"
+  },
+  {
+    "id": "counterpart-insurance",
+    "company": "Counterpart Insurance",
+    "track": "insurance",
+    "provider": "greenhouse",
+    "board": "counterpart",
+    "homepage": "https://job-boards.greenhouse.io/counterpart"
+  },
+  {
+    "id": "mgt-insurance",
+    "company": "MGT Insurance",
+    "track": "insurance",
+    "provider": "ashby",
+    "board": "mgtinsurance",
+    "homepage": "https://jobs.ashbyhq.com/mgtinsurance"
+  },
+  {
+    "id": "stand-insurance",
+    "company": "Stand Insurance",
+    "track": "insurance",
+    "provider": "ashby",
+    "board": "StandInsurance",
+    "homepage": "https://jobs.ashbyhq.com/StandInsurance"
   }
 ]
