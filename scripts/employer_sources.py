@@ -117,8 +117,7 @@ def fetch_kittelson(source, normalize, eligible, match_metros):
     def office_names(value):
         return value.replace('Orange', 'Orange, CA').replace('Washington, D.C.', 'Washington, DC')
     for card in cards:
-        headings = card.find('h3')
-                title = headings[0].text().strip() if headings else ''
+        title = card.find('h3')[0].text().strip()
         if not eligible(source, title): continue
         office = next((n.text().split('Office:', 1)[1].strip() for n in card.find('h4') if 'Office:' in n.text()), '')
         loc = '; '.join(office_names(x) for x in offices if match_metros(office_names(x))) if office == 'All' else office_names(office)
@@ -144,7 +143,8 @@ def fetch_icims(source, normalize, eligible, match_metros):
             if not cards and not re.search(r'no (?:jobs|results|positions)', doc.text(), re.I):
                 raise ValueError('iCIMS listing structure changed')
             for card in cards:
-                title = card.find('h3')[0].text().strip()
+                headings = card.find('h3')
+                title = headings[0].text().strip() if headings else ''
                 link = next(a.attrs['href'] for a in card.find('a') if '/job' in a.attrs.get('href', ''))
                 job_id = re.search(r'/jobs/(\d+)/', link).group(1)
                 seen.add(job_id)
