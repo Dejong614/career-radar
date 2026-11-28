@@ -117,7 +117,8 @@ def fetch_kittelson(source, normalize, eligible, match_metros):
     def office_names(value):
         return value.replace('Orange', 'Orange, CA').replace('Washington, D.C.', 'Washington, DC')
     for card in cards:
-        title = card.find('h3')[0].text().strip()
+        headings = card.find('h3')
+                title = headings[0].text().strip() if headings else ''
         if not eligible(source, title): continue
         office = next((n.text().split('Office:', 1)[1].strip() for n in card.find('h4') if 'Office:' in n.text()), '')
         loc = '; '.join(office_names(x) for x in offices if match_metros(office_names(x))) if office == 'All' else office_names(office)
@@ -149,10 +150,11 @@ def fetch_icims(source, normalize, eligible, match_metros):
                 seen.add(job_id)
                 fields = {n.find('dt')[0].text().strip(): n.find('dd')[0].text().strip() for n in card.find('div', 'iCIMS_JobHeaderTag') if n.find('dt') and n.find('dd')}
                 context = fields.get('Discipline/Focus', '')
-                location = card.find('div', 'left')[0].text().replace('Location : Location', '').strip()
+                location_nodes = card.find('div', 'left')
+                location = location_nodes[0].text().replace('Location : Location', '').strip() if location_nodes else ''
                 # iCIMS location is US-WA-Seattle; normalize punctuation, preserve text.
                 location = re.sub(r'\bUS-([A-Z]{2})-([^;]+)', r'\2, \1, US', location)
-                if eligible(source, title + ' ' + context) and match_metros(location):
+                if (not title or eligible(source, title + ' ' + context)) and (not location or match_metros(location)):
                     rows[job_id] = (link, context)
             next_links = [a for a in doc.find('a') if 'Next page of results' in a.text() and not {'disabled', 'invisible'} & set(a.attrs.get('class', '').split())]
             url = next_links[0].attrs['href'] if next_links else None
