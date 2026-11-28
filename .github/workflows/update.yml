@@ -76,7 +76,8 @@ jobs:
           cp web/*.js _site/web/
           cp data/jobs.json _site/data/
           if [ -f history.html ]; then
-            cp history.html careers.html _site/
+            python scripts/monthly.py _site/data/monthly.json
+            cp monthly.html history.html careers.html _site/
             cp web/*.css _site/web/
             cp data/history.json data/people.json data/people-health.json _site/data/
           fi

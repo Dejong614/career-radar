@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>月度职位趋势 · Career Radar</title><link rel="stylesheet" href="web/site.css?v=20261110-3"><link rel="stylesheet" href="web/upgrade.css?v=20261110-3"></head><body>
+<header><nav><div class="brand"><span class="mark" aria-hidden="true"></span>Career Radar</div><div class="navlinks"><a href="index.html">职位与技能</a><a href="history.html">地理与时间</a><a href="monthly.html" aria-current="page">月度职位趋势</a><a href="careers.html">同背景职业路径</a></div></nav></header>
+<main><h1>月度开放职位趋势</h1><p>比较每月最后一次采集时仍在列的岗位。每个职位 ID 只计一次，多地点岗位也只计一次。</p>
+<div class="dashboard-controls"><label>岗位类型 <select id="kind"><option value="job">普通职位（含雇佣类型未注明）</option><option value="intern">实习 / Co-op</option></select></label>
+<label>职位名称包含 <input id="query" type="search" placeholder="例如 Traffic Engineer 或 Data Scientist"></label></div>
+<p id="status" role="status">正在读取历史快照…</p>
+<div class="panel" style="overflow:auto"><table style="width:100%;text-align:left"><caption>各方向开放职位数</caption><thead><tr><th>月份</th><th>交通工程</th><th>保险研发</th><th>自动驾驶</th><th>观测日（UTC）</th><th>来源数</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>横条使用相同刻度。— 表示缺少观测或当时尚未采集该类别。来源数变化会影响跨月比较；本月数据截至最近一次采集。</p></main><script src="web/monthly.js"></script></body></html>
